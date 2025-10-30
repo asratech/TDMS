@@ -1,0 +1,251 @@
+/* Custom Icon Styles for Peminjaman Test Drive */
+
+/* FontAwesome Icon Consistency */
+.fas, .far, .fab, .fal, .fad {
+    font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "Font Awesome 6 Brands" !important;
+}
+
+/* Icon sizing consistency */
+.menu-icon.fas,
+.menu-icon.far,
+.menu-icon.fab {
+    font-size: 1.125rem;
+    width: 1.125rem;
+    height: 1.125rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Button icon spacing */
+.btn .fas,
+.btn .far,
+.btn .fab {
+    margin-right: 0.25rem;
+}
+
+.btn .fas:last-child,
+.btn .far:last-child,
+.btn .fab:last-child {
+    margin-right: 0;
+    margin-left: 0.25rem;
+}
+
+/* Dropdown icon consistency */
+.dropdown-item .fas,
+.dropdown-item .far,
+.dropdown-item .fab {
+    width: 1rem;
+    margin-right: 0.5rem;
+    text-align: center;
+}
+
+/* Card header icon spacing */
+.card-header .fas,
+.card-header .far,
+.card-header .fab {
+    margin-right: 0.5rem;
+}
+
+/* Alert icon spacing */
+.alert .fas,
+.alert .far,
+.alert .fab {
+    margin-right: 0.5rem;
+}
+
+/* Form label icon spacing */
+.form-label .fas,
+.form-label .far,
+.form-label .fab {
+    margin-right: 0.25rem;
+}
+
+/* Badge icon spacing */
+.badge .fas,
+.badge .far,
+.badge .fab {
+    margin-right: 0.25rem;
+    font-size: 0.75rem;
+}
+
+/* Table action icons */
+.table .fas,
+.table .far,
+.table .fab {
+    font-size: 0.875rem;
+}
+
+/* Icon colors for different contexts */
+.text-primary .fas,
+.text-primary .far,
+.text-primary .fab {
+    color: #696cff !important;
+}
+
+.text-success .fas,
+.text-success .far,
+.text-success .fab {
+    color: #71dd37 !important;
+}
+
+.text-danger .fas,
+.text-danger .far,
+.text-danger .fab {
+    color: #ff3e1d !important;
+}
+
+.text-warning .fas,
+.text-warning .far,
+.text-warning .fab {
+    color: #ffab00 !important;
+}
+
+.text-info .fas,
+.text-info .far,
+.text-info .fab {
+    color: #03c3ec !important;
+}
+
+.text-secondary .fas,
+.text-secondary .far,
+.text-secondary .fab {
+    color: #8592a3 !important;
+}
+
+.text-muted .fas,
+.text-muted .far,
+.text-muted .fab {
+    color: #a1acb8 !important;
+}
+
+/* Role badge specific icons */
+.badge.bg-danger .fas,
+.badge.bg-danger .far,
+.badge.bg-danger .fab {
+    color: white !important;
+}
+
+.badge.bg-warning .fas,
+.badge.bg-warning .far,
+.badge.bg-warning .fab {
+    color: white !important;
+}
+
+.badge.bg-info .fas,
+.badge.bg-info .far,
+.badge.bg-info .fab {
+    color: white !important;
+}
+
+.badge.bg-success .fas,
+.badge.bg-success .far,
+.badge.bg-success .fab {
+    color: white !important;
+}
+
+.badge.bg-secondary .fas,
+.badge.bg-secondary .far,
+.badge.bg-secondary .fab {
+    color: white !important;
+}
+
+/* Avatar initial with icons */
+.avatar-initial .fas,
+.avatar-initial .far,
+.avatar-initial .fab {
+    font-size: 1.5rem;
+}
+
+/* Loading spinner for FontAwesome */
+.fa-spin {
+    animation: fa-spin 2s infinite linear;
+}
+
+@keyframes fa-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Icon hover effects */
+.btn:hover .fas,
+.btn:hover .far,
+.btn:hover .fab {
+    transform: scale(1.05);
+    transition: transform 0.2s ease;
+}
+
+.dropdown-item:hover .fas,
+.dropdown-item:hover .far,
+.dropdown-item:hover .fab {
+    transform: translateX(2px);
+    transition: transform 0.2s ease;
+}
+
+/* Icon states for forms */
+.is-invalid ~ .input-group-text .fas,
+.is-invalid ~ .input-group-text .far,
+.is-invalid ~ .input-group-text .fab {
+    color: #ff3e1d !important;
+}
+
+.is-valid ~ .input-group-text .fas,
+.is-valid ~ .input-group-text .far,
+.is-valid ~ .input-group-text .fab {
+    color: #71dd37 !important;
+}
+
+/* Password toggle button */
+.btn-outline-secondary .fas,
+.btn-outline-secondary .far,
+.btn-outline-secondary .fab {
+    color: #8592a3;
+}
+
+.btn-outline-secondary:hover .fas,
+.btn-outline-secondary:hover .far,
+.btn-outline-secondary:hover .fab {
+    color: white;
+}
+
+/* Empty state icons */
+.text-center .fas.fa-2x,
+.text-center .far.fa-2x,
+.text-center .fab.fa-2x {
+    font-size: 2rem;
+    opacity: 0.5;
+    margin-bottom: 1rem;
+}
+
+/* Responsive icon sizes */
+@media (max-width: 768px) {
+    .card-header .fas,
+    .card-header .far,
+    .card-header .fab {
+        font-size: 1rem;
+    }
+    
+    .btn .fas,
+    .btn .far,
+    .btn .fab {
+        font-size: 0.875rem;
+    }
+}
+
+/* Dark mode compatibility (if needed) */
+@media (prefers-color-scheme: dark) {
+    .fas, .far, .fab {
+        color: inherit;
+    }
+}
+
+/* Print styles */
+@media print {
+    .fas, .far, .fab {
+        color: black !important;
+    }
+}
